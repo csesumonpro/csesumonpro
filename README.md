@@ -6,7 +6,7 @@ I'm the founder of **[Brighter Fox](https://brighterfox.com)**. Before that, I s
 
 #### What I'm building
 
-- **[SendGrail SMTP](https://wordpress.org/plugins/sendgrail/)**: free SMTP plugin with automatic fallback and full email logs
+- **[SendGrail SMTP](https://sendgrail.com/)**: free SMTP plugin with automatic fallback and full email logs
 - **[Ink Player](https://inkplayer.com)**: a WordPress video player that turns viewers into leads
 - **[Marker CRM](https://markercrm.com)**: a CRM that lives inside WordPress
 - **[WP Analyze](https://wpanalyze.com)**: free growth tracking and security reports for any WordPress plugin
